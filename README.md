@@ -1,4 +1,4 @@
-- 👋 Hi, I’m Hritik Goyal. Final-Year Student at IIITG.
+- 👋 Hi, I’m Hritik Goyal. Graduate from IIITG, working as SWE @Microsoft.
 - 👀 I’m interested in ML/AI.
 - 🌱 I’m currently learning LLMs and other Deep Learning related frameworks.
 - 📫 You can contact me through my mail-id: hritikgl5@gmail.com
